@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+packages/backend/dist
+packages/backend/node_modules
+packages/frontend/dist
+packages/frontend/node_modules
+.prisma
+package-lock.json
